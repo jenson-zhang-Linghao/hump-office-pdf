@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="{{locale}}" data-base="{{base}}" data-site-url="{{siteUrl}}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f9f6">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <title>{{siteTitle}}</title>
+    <meta name="description" content="{{siteDescription}}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hump PDF">
+    <meta property="og:title" content="{{siteTitle}}">
+    <meta property="og:description" content="{{siteDescription}}">
+    <meta property="og:locale" content="{{socialLocale}}">
+    <meta property="og:locale:alternate" content="{{socialAlternate}}">
+    <!-- site-metadata -->
+  </head>
+  <body>
+    <div id="app">
+      <header class="top">
+        <a class="brand-icon" href="{{currentPath}}" aria-label="Hump PDF"><i aria-hidden="true" class="icon icon-file-text"></i></a>
+        <div class="file-meta"><span id="filename">{{loadingDemo}}</span><span id="dirty" hidden>{{unsaved}}</span></div>
+        <div class="top-actions" role="group" aria-label="{{fileHistory}}" data-i18n-label="fileHistory">
+          <button type="button" id="undo" class="icon-button" title="{{undoShortcut}}" data-i18n-title="undoShortcut" aria-label="{{undo}}" data-i18n-label="undo" disabled><i aria-hidden="true" class="icon icon-undo-2"></i></button>
+          <button type="button" id="redo" class="icon-button" title="{{redoShortcut}}" data-i18n-title="redoShortcut" aria-label="{{redo}}" data-i18n-label="redo" disabled><i aria-hidden="true" class="icon icon-redo-2"></i></button>
+          <span class="action-divider" aria-hidden="true"></span>
+          <a class="language-switch" id="language-switch" href="{{alternatePath}}" lang="{{alternateLocale}}" hreflang="{{alternateLocale}}">{{alternateLabel}}</a>
+          <button type="button" id="open" class="icon-button" title="{{openFile}}" data-i18n-title="openFile" aria-label="{{openFile}}" data-i18n-label="openFile"><i aria-hidden="true" class="icon icon-folder-open"></i></button>
+          <button type="button" id="export" class="icon-button export-button" title="{{exportPdf}}" aria-label="{{exportPdf}}" data-i18n-label="exportPdf" disabled><i aria-hidden="true" class="icon icon-download"></i></button>
+        </div>
+      </header>
+      <nav id="ribbon" class="ribbon" aria-label="{{toolbar}}" data-i18n-label="toolbar">
+        <div class="tool-group" role="group" aria-label="{{read}}" data-i18n-label="read">
+          <button type="button" class="icon-button" id="find" title="{{findShortcut}}" data-i18n-title="findShortcut"><i aria-hidden="true" class="icon icon-search"></i><span data-i18n="findText">{{findText}}</span></button>
+        </div>
+        <div class="tool-group" role="group" aria-label="{{modifyContent}}" data-i18n-label="modifyContent">
+          <button type="button" class="icon-button" id="modify" data-tool="modify" title="{{modify}}"><i aria-hidden="true" class="icon icon-mouse-pointer-2"></i><span>{{modify}}</span></button>
+        </div>
+        <div class="tool-group" role="group" aria-label="{{annotations}}" data-i18n-label="annotations">
+          <button type="button" class="icon-button" id="show-annotations" title="{{annotationList}}" data-i18n-title="annotationList"><i aria-hidden="true" class="icon icon-message-square"></i><span data-i18n="annotationList">{{annotationList}}</span></button>
+          <button type="button" class="icon-button" id="annotate-text" title="{{annotateText}}" data-i18n-title="annotateText"><i aria-hidden="true" class="icon icon-text-cursor-input"></i><span data-i18n="annotateText">{{annotateText}}</span></button>
+          <button type="button" class="icon-button" data-tool="highlight" title="{{areaHighlight}}" data-i18n-title="areaHighlight"><i aria-hidden="true" class="icon icon-highlighter"></i><span data-i18n="areaHighlight">{{areaHighlight}}</span></button>
+          <button type="button" class="icon-button" data-tool="ink" title="{{ink}}" data-i18n-title="ink"><i aria-hidden="true" class="icon icon-pencil"></i><span data-i18n="ink">{{ink}}</span></button>
+          <button type="button" class="icon-button" data-tool="note" title="{{addNote}}" data-i18n-title="addNote"><i aria-hidden="true" class="icon icon-sticky-note"></i><span data-i18n="addNote">{{addNote}}</span></button>
+        </div>
+        <div class="tool-group" role="group" aria-label="{{fillAndSign}}" data-i18n-label="fillAndSign">
+          <button type="button" class="icon-button" id="fill-form" title="{{fillForm}}" data-i18n-title="fillForm"><i aria-hidden="true" class="icon icon-list-checks"></i><span data-i18n="fillForm">{{fillForm}}</span></button>
+          <button type="button" class="icon-button" data-tool="signature" title="{{signature}}" data-i18n-title="signature"><i aria-hidden="true" class="icon icon-signature"></i><span data-i18n="signature">{{signature}}</span></button>
+        </div>
+        <div class="tool-group" role="group" aria-label="{{pages}}" data-i18n-label="pages">
+          <button type="button" class="icon-button" id="delete-page" title="{{deletePage}}" data-i18n-title="deletePage"><i aria-hidden="true" class="icon icon-trash-2"></i><span data-i18n="deletePage">{{deletePage}}</span></button>
+        </div>
+      </nav>
+      <main class="workbench">
+        <aside id="sidebar" class="sidebar" aria-label="{{thumbnails}}" data-i18n-label="thumbnails">
+          <div class="panel-heading">
+            <div><h2 data-i18n="pages">{{pages}}</h2><p id="page-count">—</p></div>
+            <div class="sidebar-controls">
+              <button type="button" class="icon-button" id="show-page-menu" title="{{pageMenu}}" data-i18n-title="pageMenu" aria-label="{{pageMenuLabel}}" data-i18n-label="pageMenuLabel" aria-haspopup="menu" aria-controls="page-menu" aria-expanded="false" disabled><i aria-hidden="true" class="icon icon-ellipsis"></i></button>
+              <button type="button" class="icon-button" id="hide-sidebar" aria-label="{{hideSidebar}}" data-i18n-label="hideSidebar" title="{{hideSidebar}}" data-i18n-title="hideSidebar"><i aria-hidden="true" class="icon icon-panel-left-close"></i></button>
+            </div>
+          </div>
+          <div id="thumbnails" class="thumbnails"></div>
+        </aside>
+        <section class="viewer" aria-label="{{preview}}" data-i18n-label="preview">
+          <button type="button" class="button primary" id="annotate-selection" hidden><i aria-hidden="true" class="icon icon-message-square"></i><span data-i18n="addAnnotation">{{addAnnotation}}</span></button>
+          <button type="button" id="show-sidebar" class="icon-button reveal-sidebar" aria-label="{{showSidebar}}" data-i18n-label="showSidebar" title="{{showSidebar}}" data-i18n-title="showSidebar" hidden><i aria-hidden="true" class="icon icon-panel-left-open"></i></button>
+          <div id="viewport" class="viewport" tabindex="0" aria-label="{{pdfPage}}" data-i18n-label="pdfPage">
+            <div id="stage" class="stage"><p class="empty" data-i18n="loadingDemo">{{loadingDemo}}</p></div>
+          </div>
+          <div class="viewer-footer" role="group" aria-label="{{statusBar}}" data-i18n-label="statusBar">
+            <div class="footer-group">
+              <button type="button" id="previous" class="icon-button" aria-label="{{previousPage}}" data-i18n-label="previousPage" title="{{previousPage}}" data-i18n-title="previousPage"><i aria-hidden="true" class="icon icon-chevron-left"></i></button>
+              <label class="current-page"><input id="page-number" aria-label="{{pageNumber}}" data-i18n-label="pageNumber" type="number" min="1" value="1"> <span id="total-pages">/ 0</span></label>
+              <button type="button" id="next" class="icon-button" aria-label="{{nextPage}}" data-i18n-label="nextPage" title="{{nextPage}}" data-i18n-title="nextPage"><i aria-hidden="true" class="icon icon-chevron-right"></i></button>
+            </div>
+            <div class="footer-group">
+              <button type="button" id="zoom-out" class="icon-button" aria-label="{{zoomOut}}" data-i18n-label="zoomOut" title="{{zoomOut}}" data-i18n-title="zoomOut"><i aria-hidden="true" class="icon icon-minus"></i></button>
+              <output id="zoom-label">100%</output>
+              <button type="button" id="zoom-in" class="icon-button" aria-label="{{zoomIn}}" data-i18n-label="zoomIn" title="{{zoomIn}}" data-i18n-title="zoomIn"><i aria-hidden="true" class="icon icon-plus"></i></button>
+              <button type="button" id="zoom-fit" class="icon-button" aria-label="{{fit}}" data-i18n-label="fit" title="{{fit}}" data-i18n-title="fit"><i aria-hidden="true" class="icon icon-maximize"></i></button>
+            </div>
+            <div class="footer-group page-actions" role="group" aria-label="{{pageActions}}" data-i18n-label="pageActions">
+              <button type="button" class="icon-button" id="rotate-left" title="{{rotateLeft}}" data-i18n-title="rotateLeft" aria-label="{{rotateLeft}}" data-i18n-label="rotateLeft"><i aria-hidden="true" class="icon icon-rotate-ccw"></i></button>
+              <button type="button" class="icon-button" id="rotate-right" title="{{rotateRight}}" data-i18n-title="rotateRight" aria-label="{{rotateRight}}" data-i18n-label="rotateRight"><i aria-hidden="true" class="icon icon-rotate-cw"></i></button>
+              <button type="button" class="icon-button" id="page-up" title="{{pageUp}}" data-i18n-title="pageUp" aria-label="{{pageUp}}" data-i18n-label="pageUp"><i aria-hidden="true" class="icon icon-arrow-up"></i></button>
+              <button type="button" class="icon-button" id="page-down" title="{{pageDown}}" data-i18n-title="pageDown" aria-label="{{pageDown}}" data-i18n-label="pageDown"><i aria-hidden="true" class="icon icon-arrow-down"></i></button>
+            </div>
+          </div>
+        </section>
+        <aside id="inspector" class="inspector" aria-label="{{properties}}" data-i18n-label="properties">
+          <div class="panel-heading">
+            <div><h2 id="tool-heading">{{readPdf}}</h2><p id="tool-subtitle">{{readyHelp}}</p></div>
+          </div>
+          <div class="annotation-navigation" id="annotation-navigation" role="group" aria-label="{{annotationNav}}" data-i18n-label="annotationNav" hidden>
+            <button type="button" class="button" id="previous-annotation" disabled><i class="icon icon-chevron-left" aria-hidden="true"></i><span data-i18n="previousAnnotation">{{previousAnnotation}}</span></button>
+            <output id="annotation-position" aria-live="polite" aria-label="{{annotationPosition}}" data-i18n-label="annotationPosition"></output>
+            <button type="button" class="button" id="next-annotation" disabled><span data-i18n="nextAnnotation">{{nextAnnotation}}</span><i class="icon icon-chevron-right" aria-hidden="true"></i></button>
+          </div>
+          <div id="tool-panel" class="tool-panel"></div>
+          <div class="local"><i aria-hidden="true" class="icon icon-shield-check"></i><span data-i18n="localProcessing">{{localProcessing}}</span><a href="#about" data-i18n="aboutLink">{{aboutLink}}</a></div>
+        </aside>
+      </main>
+    </div>
+    <section class="product-info" id="about" aria-labelledby="about-title">
+      <h1 id="about-title" data-i18n="aboutTitle">{{aboutTitle}}</h1>
+      <p data-i18n="aboutIntro">{{aboutIntro}}</p>
+      <ul>
+        <li data-i18n="aboutEdit">{{aboutEdit}}</li>
+        <li data-i18n="aboutReview">{{aboutReview}}</li>
+        <li data-i18n="aboutPages">{{aboutPages}}</li>
+      </ul>
+    </section>
+    <input id="file-input" type="file" accept=".pdf,application/pdf" hidden>
+    <input id="image-input" type="file" accept="image/png,image/jpeg" hidden>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div id="page-menu" class="page-menu" role="menu" aria-label="{{currentPageActions}}" data-i18n-label="currentPageActions" hidden></div>
+    <dialog id="dialog">
+      <form id="dialog-form">
+        <div class="dialog-heading"><h2 id="dialog-title"></h2><button type="button" class="icon-button" id="close-dialog" aria-label="{{close}}" data-i18n-label="close"><i aria-hidden="true" class="icon icon-x"></i></button></div>
+        <p id="dialog-help"></p>
+        <div id="dialog-fields"></div>
+        <p id="dialog-error" class="dialog-error" hidden></p>
+        <div class="dialog-actions"><button type="button" id="cancel-dialog" class="button" data-i18n="cancel">{{cancel}}</button><button type="submit" id="apply-dialog" class="button primary" data-i18n="apply">{{apply}}</button></div>
+      </form>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

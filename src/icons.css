@@ -1,0 +1,36 @@
+@font-face{font-family:Lucide;src:url("../node_modules/lucide-static/font/lucide.woff2") format("woff2");font-display:block}
+.icon{font-family:Lucide;font-style:normal;font-weight:normal}
+.icon-arrow-down:before { content: "\e046"; }
+.icon-arrow-up:before { content: "\e04e"; }
+.icon-chevron-left:before { content: "\e072"; }
+.icon-chevron-right:before { content: "\e073"; }
+.icon-download:before { content: "\e0b6"; }
+.icon-file-text:before { content: "\e0d0"; }
+.icon-folder-open:before { content: "\e246"; }
+.icon-highlighter:before { content: "\e0f7"; }
+.icon-image:before { content: "\e0f9"; }
+.icon-list-checks:before { content: "\e1cf"; }
+.icon-maximize:before { content: "\e115"; }
+.icon-minus:before { content: "\e11f"; }
+.icon-mouse-pointer-2:before { content: "\e1c2"; }
+.icon-panel-left-close:before { content: "\e21b"; }
+.icon-panel-left-open:before { content: "\e21c"; }
+.icon-pencil:before { content: "\e1f8"; }
+.icon-plus:before { content: "\e140"; }
+.icon-redo-2:before { content: "\e29f"; }
+.icon-rotate-ccw:before { content: "\e14b"; }
+.icon-rotate-cw:before { content: "\e14c"; }
+.icon-search:before { content: "\e154"; }
+.icon-shield-check:before { content: "\e1fe"; }
+.icon-signature:before { content: "\e5f6"; }
+.icon-square:before { content: "\e16a"; }
+.icon-sticky-note:before { content: "\e302"; }
+.icon-text-cursor-input:before { content: "\e264"; }
+.icon-trash-2:before { content: "\e18d"; }
+.icon-type:before { content: "\e197"; }
+.icon-undo-2:before { content: "\e2a0"; }
+.icon-x:before { content: "\e1b1"; }
+.icon-ellipsis:before { content: "\e0ba"; }
+.icon-chevron-down:before { content: "\e071"; }
+.icon-check:before { content: "\e070"; }
+.icon-message-square:before { content: "\e11a"; }
