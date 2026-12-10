@@ -28,7 +28,7 @@ export function siteConfig(rawUrl) {
     };
     const tags = [];
     const schema = {
-      '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Hump PDF',
+      '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'OwlOffice PDF',
       applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', inLanguage: locale,
       description: messages.siteDescription[column],
     };

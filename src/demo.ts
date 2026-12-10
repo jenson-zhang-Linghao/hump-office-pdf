@@ -76,6 +76,6 @@ export async function demo() {
     return page;
   });
   pdf.setTitle('Studio project brief');
-  pdf.setCreator('Hump PDF');
+  pdf.setCreator('OwlOffice PDF');
   return pdf.save();
 }

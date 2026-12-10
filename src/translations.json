@@ -1,8 +1,8 @@
 {
-  "siteTitle": ["Hump PDF｜在线 PDF 编辑器 · 修改文字、图片和批注", "Hump PDF – Online PDF Editor for Text, Images and Comments"],
-  "siteDescription": ["在浏览器中直接修改 PDF 文字、替换图片、添加批注、重排页面和填写表单。Hump PDF 在本机处理文件，支持中文和英文界面。", "Edit PDF text, replace images, add comments, reorder pages, and fill forms with Hump PDF. Files are processed locally in your browser."],
-  "aboutTitle": ["Hump PDF 在线 PDF 编辑器", "Hump PDF Online PDF Editor"],
-  "aboutIntro": ["打开 PDF 即可编辑。原文件在浏览器内处理，你可以把修改后的 PDF 下载到本机。", "Open a PDF to start editing. Hump PDF processes the file in your browser and lets you download an edited copy."],
+  "siteTitle": ["OwlOffice PDF｜在线 PDF 编辑器 · 修改文字、图片和批注", "OwlOffice PDF – Online PDF Editor for Text, Images and Comments"],
+  "siteDescription": ["在浏览器中直接修改 PDF 文字、替换图片、添加批注、重排页面和填写表单。OwlOffice PDF 在本机处理文件，支持中文和英文界面。", "Edit PDF text, replace images, add comments, reorder pages, and fill forms with OwlOffice PDF. Files are processed locally in your browser."],
+  "aboutTitle": ["OwlOffice PDF 在线 PDF 编辑器", "OwlOffice PDF Online PDF Editor"],
+  "aboutIntro": ["打开 PDF 即可编辑。原文件在浏览器内处理，你可以把修改后的 PDF 下载到本机。", "Open a PDF to start editing. OwlOffice PDF processes the file in your browser and lets you download an edited copy."],
   "aboutEdit": ["修改 PDF 上已有的文字、字体、字号和颜色，或选中、替换、旋转和调整图片。", "Edit existing PDF text and change its font, size, or color. Select images to replace, rotate, or resize them."],
   "aboutReview": ["选中文字即可添加批注。利用编号和上一条、下一条跨页查看，也可以使用区域高亮、手绘和便签。", "Select text to add a comment. Navigate numbered comments across pages, highlight areas, draw freehand, or leave sticky notes."],
   "aboutPages": ["拖动缩略图重排 PDF 页面，旋转或删除页面，也可填写表单并绘制手写签名。", "Reorder PDF pages using thumbnails, rotate or delete pages, fill forms, and draw a signature."],

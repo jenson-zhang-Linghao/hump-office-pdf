@@ -1,12 +1,12 @@
-# Hump PDF · 在线 PDF 编辑器 / Online PDF Editor
+# OwlOffice PDF · 在线 PDF 编辑器 / Online PDF Editor
 
 [简体中文](#简体中文) · [English](#english)
 
-[在线使用中文版](https://jenson-zhang-linghao.github.io/hump-office-pdf/) · [Open the English editor](https://jenson-zhang-linghao.github.io/hump-office-pdf/en/)
+[在线使用中文版](https://jenson-zhang-linghao.github.io/OwlOffice-pdf/) · [Open the English editor](https://jenson-zhang-linghao.github.io/OwlOffice-pdf/en/)
 
 ## 简体中文
 
-Hump PDF 是一个支持简体中文和英文的在线 PDF 编辑器。可以直接在浏览器里修改 PDF 文字、替换图片、添加批注、调整页面顺序和填写表单。文件在当前浏览器处理，生成的 PDF 可下载到本机。
+OwlOffice PDF 是一个支持简体中文和英文的在线 PDF 编辑器。可以直接在浏览器里修改 PDF 文字、替换图片、添加批注、调整页面顺序和填写表单。文件在当前浏览器处理，生成的 PDF 可下载到本机。
 
 ### 功能
 
@@ -38,7 +38,7 @@ SITE_URL=https://your-domain.example/ npm run build
 
 ## English
 
-Hump PDF is a bilingual online PDF editor with a Simplified Chinese and English interface. Edit PDF text, replace images, annotate documents, rearrange pages, and fill forms directly in your browser. Files are processed locally, and the edited PDF is available to download.
+OwlOffice PDF is a bilingual online PDF editor with a Simplified Chinese and English interface. Edit PDF text, replace images, annotate documents, rearrange pages, and fill forms directly in your browser. Files are processed locally, and the edited PDF is available to download.
 
 ### Features
 
