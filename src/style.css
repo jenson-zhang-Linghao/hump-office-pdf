@@ -1,11 +1,11 @@
-@font-face{font-family:'Hump Noto Sans SC';src:url('/NotoSansSC.ttf') format('truetype');font-display:swap}
-@font-face{font-family:'Hump Noto Serif SC';src:url('/NotoSerifSC.ttf') format('truetype');font-display:swap}
-@font-face{font-family:'Hump Ma Shan Zheng';src:url('/fonts/MaShanZheng.ttf') format('truetype');font-display:swap}
-@font-face{font-family:'Hump ZCOOL XiaoWei';src:url('/fonts/ZCOOLXiaoWei.ttf') format('truetype');font-display:swap}
-@font-face{font-family:'Hump ZCOOL QingKe HuangYou';src:url('/fonts/ZCOOLQingKeHuangYou.ttf') format('truetype');font-display:swap}
-@font-face{font-family:'Hump Inter';src:url('/fonts/Inter.ttf') format('truetype');font-display:swap}
-@font-face{font-family:'Hump Playfair Display';src:url('/fonts/PlayfairDisplay.ttf') format('truetype');font-display:swap}
-@font-face{font-family:'Hump IBM Plex Mono';src:url('/fonts/IBMPlexMono.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice Noto Sans SC';src:url('/NotoSansSC.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice Noto Serif SC';src:url('/NotoSerifSC.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice Ma Shan Zheng';src:url('/fonts/MaShanZheng.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice ZCOOL XiaoWei';src:url('/fonts/ZCOOLXiaoWei.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice ZCOOL QingKe HuangYou';src:url('/fonts/ZCOOLQingKeHuangYou.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice Inter';src:url('/fonts/Inter.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice Playfair Display';src:url('/fonts/PlayfairDisplay.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'OwlOffice IBM Plex Mono';src:url('/fonts/IBMPlexMono.ttf') format('truetype');font-display:swap}
 @font-face{font-family:'Font Preview sans-sc';src:url('/fonts/preview/sans-sc.woff') format('woff');font-display:swap}
 @font-face{font-family:'Font Preview serif-sc';src:url('/fonts/preview/serif-sc.woff') format('woff');font-display:swap}
 @font-face{font-family:'Font Preview ma-shan';src:url('/fonts/preview/ma-shan.woff') format('woff');font-display:swap}

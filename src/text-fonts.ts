@@ -9,18 +9,18 @@ const standardTextFonts = {
 } as const;
 
 const chineseTextFonts = {
-  'sans-sc': { label: 'notoSans', aliases: '思源黑体, Noto Sans SC, Source Han Sans', file: 'NotoSansSC.ttf', css: '"Hump Noto Sans SC", "PingFang SC", sans-serif' },
-  'serif-sc': { label: 'notoSerif', aliases: '思源宋体, Noto Serif SC, Source Han Serif', file: 'NotoSerifSC.ttf', css: '"Hump Noto Serif SC", Songti, serif' },
-  'ma-shan': { label: 'maShan', aliases: '马善政楷体, Ma Shan Zheng', file: 'fonts/MaShanZheng.ttf', css: '"Hump Ma Shan Zheng", "Hump Noto Sans SC", serif' },
-  'zcool-xiaowei': { label: 'xiaoWei', aliases: '站酷小薇体, ZCOOL XiaoWei', file: 'fonts/ZCOOLXiaoWei.ttf', css: '"Hump ZCOOL XiaoWei", "Hump Noto Sans SC", serif' },
-  'zcool-qingke': { label: 'qingKe', aliases: '站酷庆科黄油体, ZCOOL QingKe HuangYou', file: 'fonts/ZCOOLQingKeHuangYou.ttf', css: '"Hump ZCOOL QingKe HuangYou", "Hump Noto Sans SC", sans-serif' },
+  'sans-sc': { label: 'notoSans', aliases: '思源黑体, Noto Sans SC, Source Han Sans', file: 'NotoSansSC.ttf', css: '"OwlOffice Noto Sans SC", "PingFang SC", sans-serif' },
+  'serif-sc': { label: 'notoSerif', aliases: '思源宋体, Noto Serif SC, Source Han Serif', file: 'NotoSerifSC.ttf', css: '"OwlOffice Noto Serif SC", Songti, serif' },
+  'ma-shan': { label: 'maShan', aliases: '马善政楷体, Ma Shan Zheng', file: 'fonts/MaShanZheng.ttf', css: '"OwlOffice Ma Shan Zheng", "OwlOffice Noto Sans SC", serif' },
+  'zcool-xiaowei': { label: 'xiaoWei', aliases: '站酷小薇体, ZCOOL XiaoWei', file: 'fonts/ZCOOLXiaoWei.ttf', css: '"OwlOffice ZCOOL XiaoWei", "OwlOffice Noto Sans SC", serif' },
+  'zcool-qingke': { label: 'qingKe', aliases: '站酷庆科黄油体, ZCOOL QingKe HuangYou', file: 'fonts/ZCOOLQingKeHuangYou.ttf', css: '"OwlOffice ZCOOL QingKe HuangYou", "OwlOffice Noto Sans SC", sans-serif' },
 } as const;
 
 const westernTextFonts = {
   ...standardTextFonts,
-  inter: { label: 'Inter', file: 'fonts/Inter.ttf', css: '"Hump Inter", Arial, sans-serif' },
-  playfair: { label: 'Playfair Display', file: 'fonts/PlayfairDisplay.ttf', css: '"Hump Playfair Display", Georgia, serif' },
-  'plex-mono': { label: 'IBM Plex Mono', file: 'fonts/IBMPlexMono.ttf', css: '"Hump IBM Plex Mono", "Courier New", monospace' },
+  inter: { label: 'Inter', file: 'fonts/Inter.ttf', css: '"OwlOffice Inter", Arial, sans-serif' },
+  playfair: { label: 'Playfair Display', file: 'fonts/PlayfairDisplay.ttf', css: '"OwlOffice Playfair Display", Georgia, serif' },
+  'plex-mono': { label: 'IBM Plex Mono', file: 'fonts/IBMPlexMono.ttf', css: '"OwlOffice IBM Plex Mono", "Courier New", monospace' },
 } as const;
 
 const fonts = { ...chineseTextFonts, ...westernTextFonts };
